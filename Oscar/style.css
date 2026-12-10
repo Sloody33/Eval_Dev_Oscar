@@ -17,8 +17,14 @@ header h1{
 #logoHeader{
     display: flex;
     justify-content: center;
-    width: 30%;
+    width: auto;
 }
+
+#logoFin img {
+    display: block;
+    margin: auto;
+}
+
 
 .titre{
     font-family: "Open Sans Condensed" ;
@@ -55,11 +61,9 @@ header h1{
 .film img:hover{
     border: 2px solid #fefefe;
     transform: scale(1.25);
-}
-
-.film img:hovered{
     opacity: 100%;
 }
+
 
 .film p {
     background-color: #fefefe;
@@ -90,14 +94,22 @@ header h1{
     .film {
         width: 45%;
     }
+    
 }
 
 @media (max-width: 600px) {
     #affiche_box {
         margin: 0 5%;
+        justify-content: center;
     }
 
     .film {
-        width: 45%;
+        width: 90%;
+    }
+    header img {
+        width: 100%;
+    }
+    #logoFin img{
+        width: 100%;
     }
 }
