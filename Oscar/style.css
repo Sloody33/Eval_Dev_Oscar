@@ -2,6 +2,7 @@ body{
     background-color: #000000;
     font-family: montserrat;
     color: #fefefe;
+    margin: 0;
 }
 
 header{
@@ -10,5 +11,33 @@ header{
 
 header h1{
     color: #a9994e;
+}
+
+
+#affiche_box {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 0% 20%;
+}
+
+.film {
+    width: 30%;
+}
+
+.film img {
+    width: 100%;
+    object-fit: fill;
+}
+
+.film p {
+    background-color: #fefefe;
+    color: #000000;
+    text-align: center;
+    padding: 5px;
+    margin : 0%;
 }
 
