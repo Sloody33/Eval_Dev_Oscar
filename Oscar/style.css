@@ -1,7 +1,12 @@
 body{
     background-color: #000000;
+    font-family: montserrat;
 }
 
 header{
     background-color: #fefefe;
+}
+
+header h1{
+    color: #a9994e;
 }
