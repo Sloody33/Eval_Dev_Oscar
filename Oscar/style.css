@@ -53,9 +53,12 @@ header h1{
 }
 
 .film img:hover{
-    opacity: 100%;
     border: 2px solid #fefefe;
     transform: scale(1.25);
+}
+
+.film img:hovered{
+    opacity: 100%;
 }
 
 .film p {
@@ -64,6 +67,12 @@ header h1{
     text-align: center;
     padding: 5px;
     margin : 0%;
+    transition: background-color 3s, color 3s;
+}
+
+.film p:hover{
+    background-color: #000000;
+    color: #fefefe;
 }
 
 #texte{
