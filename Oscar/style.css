@@ -1,18 +1,28 @@
 body{
     background-color: #000000;
-    font-family: montserrat;
+    font-family: "montserrat";
     color: #fefefe;
     margin: 0;
 }
 
 header{
     background-color: #fefefe;
+    
 }
 
 header h1{
     color: #a9994e;
+    text-align: center;
 }
 
+.titre{
+    font-family: "Open Sans Condensed" ;
+    font-weight: bolder;
+}
+
+#question{
+    text-align: center;
+}
 
 #affiche_box {
     display: flex;
@@ -43,3 +53,6 @@ header h1{
     margin : 0%;
 }
 
+#texte{
+    text-align: center;
+}
