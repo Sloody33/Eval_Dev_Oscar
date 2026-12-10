@@ -30,6 +30,8 @@ header h1{
 
 .film img {
     width: 100%;
+    /* commande forçant le ratio de l'image pour qu'elles ait toutes la meme taille*/
+    aspect-ratio: 2 / 3;
     object-fit: fill;
 }
 
