@@ -49,11 +49,13 @@ header h1{
     aspect-ratio: 2 / 3;
     object-fit: fill;
     opacity: 50%;
+    transition: transform 2s;
 }
 
 .film img:hover{
     opacity: 100%;
     border: 2px solid #fefefe;
+    transform: scale(1.25);
 }
 
 .film p {
