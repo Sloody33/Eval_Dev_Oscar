@@ -7,7 +7,6 @@ body{
 
 header{
     background-color: #fefefe;
-    
 }
 
 header h1{
@@ -15,9 +14,16 @@ header h1{
     text-align: center;
 }
 
+#logoHeader{
+    display: flex;
+    justify-content: center;
+    width: 30%;
+}
+
 .titre{
     font-family: "Open Sans Condensed" ;
-    font-weight: bolder;
+    text-transform: uppercase;
+    font-size: 35px;
 }
 
 #question{
@@ -27,8 +33,7 @@ header h1{
 #affiche_box {
     display: flex;
     flex-wrap: wrap;
-
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     gap: 30px;
     margin: 0% 20%;
@@ -43,6 +48,12 @@ header h1{
     /* commande forçant le ratio de l'image pour qu'elles ait toutes la meme taille*/
     aspect-ratio: 2 / 3;
     object-fit: fill;
+    opacity: 50%;
+}
+
+.film img:hover{
+    opacity: 100%;
+    border: 2px solid #fefefe;
 }
 
 .film p {
@@ -55,4 +66,27 @@ header h1{
 
 #texte{
     text-align: center;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    #affiche_box {
+        margin: 0 10%;
+    }
+
+    .film {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    #affiche_box {
+        margin: 0 5%;
+    }
+
+    .film {
+        width: 45%;
+    }
 }
